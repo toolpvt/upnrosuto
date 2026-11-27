@@ -76,125 +76,186 @@
 75: Khe núi tử thần
 76: Núi đá
 77: Rừng đá
-78: Núi khỉ đỏ
-79: Núi khỉ vàng
-80: Hang quỷ chim
-81: Núi khỉ đen
-82: Hang khỉ đen
-83: Siêu Thị
-84: Hành tinh M-2
-85: Hành tinh Polaris
-86: Hành tinh Cretaceous
-87: Hành tinh Monmaasu
-88: Hành tinh Rudeeze
-89: Hành tinh Gelbo
-90: Hành tinh Tigere
-91: Thành phố phía đông
-92: Thành phố phía nam
-93: Đảo Balê
-94: Cao nguyên
-95: Thành phố phía bắc
-96: Ngọn núi phía bắc
-97: Thung lũng phía bắc
-98: Thị trấn Ginder
-99: Nhà Bunma
-100: Võ đài Xên bọ hung
-101: Sân sau siêu thị
-102: Cánh đồng tuyết
-103: Rừng tuyết
-104: Núi tuyết
-105: Dòng sông băng
-106: Rừng băng
-107: Hang băng
-108: Đông Nam Karin
-109: Võ đài Hạt Mít
-110: Đại hội võ thuật
-111: Cổng phi thuyền
-112: Phòng chờ
-113: Cửa Ải 1
-114: Cửa Ải 2
-115: Cửa Ải 3
-116: Phòng chỉ huy
-117: Ngũ Hành Sơn
-118: Ngũ Hành Sơn
-119: Ngũ Hành Sơn
-120: Thành phố Santa
-121: Cổng phi thuyền
-122: Bụng Mabư
-123: Đại hội võ thuật
-124: Hành Tinh Yardart
-125: Hành Tinh Yardart 2
-126: Hành Tinh Yardart 3
-127: Động hải tặc
-128: Hang Bạch Tuộc
-129: Động kho báu
-130: Cảng hải tặc
-131: Hành tinh Potaufeu
-132: Hang động Potaufeu
-133: Con đường rắn độc
-134: Con đường rắn độc
-135: Con đường rắn độc
-136: Hoang mạc
-137: Võ Đài Siêu Cấp
-138: Tây Karin
-139: Sa mạc
-140: Lâu đài Lychee
-141: Thành phố Santa
-142: Hành tinh bóng tối
-143: Vùng đất băng giá
-144: Lãnh địa bang hội
-145: Hành tinh Bill
-146: Hành tinh ngục tù
-147: Tây thánh địa
-148: Đông thánh Địa
-149: Bắc thánh địa
-150: Nam thánh Địa
-151: Khu hang động
-152: Bìa rừng nguyên thủy
-153: Rừng nguyên thủy
-154: Làng Plant nguyên thủy
-155: Tranh ngọc Namếc
-156: Hành tinh ngục tù 1
-157: Cung Trăng
-158: Vườn Cà Rốt
-159: Cung Trăng
-160: Cereal
-161: Nghĩa Địa
-162: Thung lũng ánh sáng
-163: Vực bóng tối
-164: Lĩnh vực bóng tối
-165: Thung lũng bóng tối
-166: Hang Noel
-167: Vườn hoa
-168: Vườn Mai
-169: Phòng thí nghiệm Myuu
-170: Đồi hoa cúc [SKH]
-171: Rừng nấm [SKH]
-172: Rừng xương [SKH]
-173: Đồi hoang [SKH]
-174: Rừng nguyên sinh [SKH]
-175: Rừng thông Xayda [SKH]
-176: Đồi nấm tím [SKH]
-177: Thung lũng Maima [SKH]
-178: Vực maima [SKH]
-179: Hành tinh Whis
-180: Vương quốc Thỏ
-181: Thung lũng Thỏ
-182: Địa ngục thực vật
-183: Hành tinh Côn trùng
-184: Địa ngục 1
-185: Thiên đường vui vẻ
-186: Thiên đường sung sướng
-187: Địa ngục 2
-188: Đảo 2011
-189: Tường thành cổ 1
-190: Tường thành cổ 2
-191: Đấu trường thành cổ
-192: Con đường rắn độc
-193: Sa mạc hoang vu
-194: Sân trước Siêu Thị
-195: Vùng hư vô 1
-196: Vùng hư vô 2
-197: Đấu trường
-198: Địa ngục
-199: Động kho báu
+78: unkown
+79: Núi khỉ đỏ
+80: Núi khỉ vàng
+81: Hang quỷ chim
+82: Núi khỉ đen
+83: Hang khỉ đen
+84: Siêu Thị
+85: Hành tinh M-2
+86: Hành tinh Polaris
+87: Hành tinh Cretaceous
+88: Hành tinh Monmaasu
+89: Hành tinh Rudeeze
+90: Hành tinh Gelbo
+91: Hành tinh Tigere
+92: Thành phố phía đông
+93: Thành phố phía nam
+94: Đảo Balê
+95: unkown
+96: Cao nguyên
+97: Thành phố phía bắc
+98: Ngọn núi phía bắc
+99: Thung lũng phía bắc
+100: Thị trấn Ginder
+101: unkown
+102: Nhà Bunma
+103: Võ đài Xên bọ hung
+104: Sân sau siêu thị
+105: Cánh đồng tuyết
+106: Rừng tuyết
+107: Núi tuyết
+108: Dòng sông băng
+109: Rừng băng
+110: Hang băng
+111: Đông Nam Karin
+112: Võ đài Hạt Mít
+113: Đại hội võ thuật
+114: Cổng phi thuyền
+115: Phòng chờ
+116: unkown
+117: Cửa Ải 1
+118: Cửa Ải 2
+119: Cửa Ải 3
+120: Phòng chỉ huy
+121: unkown
+122: Ngũ Hành Sơn
+123: Ngũ Hành Sơn
+124: Ngũ Hành Sơn
+125: unkown
+126: Thành phố Santa
+127: Cổng phi thuyền
+128: Bụng Mabư
+129: Đại hội võ thuật
+130: unkown
+131: Hành Tinh Yardart
+132: Hành Tinh Yardart 2
+133: Hành Tinh Yardart 3
+134: unkown
+135: Động hải tặc
+136: Hang Bạch Tuộc
+137: Động kho báu
+138: Cảng hải tặc
+139: Hành tinh Potaufeu
+140: Hang động Potaufeu
+141: Con đường rắn độc
+142: Con đường rắn độc
+143: Con đường rắn độc
+144: Hoang mạc
+145: Võ Đài Siêu Cấp
+146: Tây Karin
+147: Sa mạc
+148: Lâu đài Lychee
+149: Thành phố Santa
+150: Bãi câu cá
+151: Hành tinh bóng tối
+152: Vùng đất băng giá
+153: Lãnh địa Bang Hội
+154: Hành tinh Bill
+155: Hành tinh ngục tù
+156: Tây thánh địa
+157: Đông thánh Địa
+158: Bắc thánh địa
+159: Nam thánh Địa
+160: Khu hang động
+161: Bìa rừng nguyên thủy
+162: Rừng nguyên thủy
+163: Làng Plant nguyên thủy
+164: Tranh ngọc Namếc
+165: unkown
+166: unkown
+167: unkown
+168: unkown
+169: unkown
+170: unkown
+171: unkown
+172: unkown
+173: unkown
+174: Hành tinh ngục tù 1
+175: Cung Trăng
+176: Vườn Cà Rốt
+177: Cung Trăng
+178: Cereal
+179: Nghĩa Địa
+180: Thung lũng ánh sáng
+181: Vực bóng tối
+182: Lĩnh vực bóng tối
+183: Thung lũng bóng tối
+184: Hang Noel
+185: Vườn hoa
+186: Vườn Mai
+187: Bãi biển
+188: unkown
+189: unkown
+190: Phòng thí nghiệm Myuu
+191: Đồi hoa cúc [SKH]
+192: Rừng nấm [SKH]
+193: Rừng xương [SKH]
+194: Đồi hoang [SKH]
+195: Rừng nguyên sinh [SKH]
+196: Rừng thông Xayda [SKH]
+197: Đồi nấm tím [SKH]
+198: Thung lũng Maima [SKH]
+199: Vực maima [SKH]
+200: Hành tinh Whis
+201: unkown
+202: unkown
+203: unkown
+204: Vương quốc Thỏ
+205: Thung lũng Thỏ
+206: Địa ngục thực vật
+207: Hành tinh Côn trùng
+208: Địa ngục 1
+209: Thiên đường vui vẻ
+210: Thiên đường sung sướng
+211: Địa ngục 2
+212: Đảo 2011
+213: Thị trấn đổ nát
+214: Thành Cổ Tầng 2
+215: Thành phố hoang tàn
+216: Thành phố biển lửa
+217: Khu Vực 217
+218: Khu Vực 218
+219: Khu Vực 219
+220: Khu Vực 220
+221: Khu Vực 221
+222: Khu Vực 222
+223: Khu Vực 223
+224: Thành Phố Sugarian
+225: Tàn Tích Cerealian
+226: Núi Cereal
+227: Khu Rừng Cereal
+228: unkown
+229: unkown
+230: unkown
+231: unkown
+232: unkown
+233: unkown
+234: unkown
+235: unkown
+236: unkown
+237: unkown
+238: unkown
+239: unkown
+240: unkown
+241: unkown
+242: unkown
+243: unkown
+244: unkown
+245: Tường thành cổ 1
+246: Tường thành cổ 2
+247: Đấu trường thành cổ
+248: Con đường rắn độc
+249: Sa mạc hoang vu
+250: Sân trước Siêu Thị
+251: Vùng hư vô 1
+252: Vùng hư vô 2
+253: Đấu trường
+254: Địa ngục
+255: Động kho báu
+256: Map test 1
+257: Map test 2
+258: Map test 3
+259: Bờ biển phía Đông
+260: Bờ biển phía Tây
