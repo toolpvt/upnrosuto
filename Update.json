@@ -1,6 +1,6 @@
 {
-  "Version": "2.0",
-  "Notification": "Sửa XMap",
+  "Version": "3.0",
+  "Notification": "Sửa XMap v2",
   "Update": [
     {
       "Name": "TOOLPVT.exe",
