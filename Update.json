@@ -1,6 +1,6 @@
 {
-  "Version": "5.0",
-  "Notification": "Tối ưu clear Ram",
+  "Version": "6.0",
+  "Notification": "Fix Item Map lỗi không tự biến mất",
   "Update": [
     {
       "Name": "TOOLPVT.exe",
