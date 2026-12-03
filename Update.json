@@ -1,6 +1,6 @@
 {
   "Version": "6.0",
-  "Notification": "Fix Item Map lỗi không tự biến mất",
+  "Notification": "Thêm Up Đệ tử riêng cho từng acc ở Type TS",
   "Update": [
     {
       "Name": "TOOLPVT.exe",
