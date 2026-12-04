@@ -1,6 +1,6 @@
 {
-  "Version": "6.0",
-  "Notification": "Thêm Up Đệ tử riêng cho từng acc ở Type TS",
+  "Version": "7.0",
+  "Notification": "Tăng cường chống check",
   "Update": [
     {
       "Name": "TOOLPVT.exe",
