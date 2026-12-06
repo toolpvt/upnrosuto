@@ -1,6 +1,6 @@
 {
-  "Version": "7.0",
-  "Notification": "Tăng cường chống check",
+  "Version": "8.0",
+  "Notification": "Fix lỗi không tự auto login khi bị mất kết nối",
   "Update": [
     {
       "Name": "TOOLPVT.exe",
