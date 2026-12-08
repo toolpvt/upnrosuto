@@ -1,25 +1,10 @@
 {
-  "Version": "8.0",
-  "Notification": "Fix lỗi không tự auto login khi bị mất kết nối",
+  "Version": "9.0",
+  "Notification": "Tối ưu",
   "Update": [
     {
       "Name": "TOOLPVT.exe",
       "Link": "https://raw.githubusercontent.com/toolpvt/upnrosuto/main/TOOLPVT.exe",
-      "Path": "\\"
-    },
-    {
-      "Name": "TOOL_UPSM.exe",
-      "Link": "https://raw.githubusercontent.com/toolpvt/upnrosuto/main/TOOL_UPSM.exe",
-      "Path": "\\"
-    },
-    {
-      "Name": "iditem.txt",
-      "Link": "https://raw.githubusercontent.com/toolpvt/upnrosuto/main/iditem.txt",
-      "Path": "\\"
-    },
-    {
-      "Name": "mapid.txt",
-      "Link": "https://raw.githubusercontent.com/toolpvt/upnrosuto/main/mapid.txt",
       "Path": "\\"
     }
   ]
